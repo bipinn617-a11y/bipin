@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Page Title</title>
+
+</head>
+
+<body bgcolor="Aqua">
+
+
+
+
+
+<a href="https://en.wikipedia.org/wiki/Kyoto" target="_blank"> Wikipedia </a>
+
+
+
+<br>
+
+
+
+<a href="mailto:a_pariyar@kcg.ac.jp">Send me an Email </a>
+
+
+
+<br>
+
+
+
+<img src="https://blog.japanwondertravel.com/wp-content/uploads/2018/12/sorasak-_UIN-pFfJ7c-unsplash.jpg" width="200px"> 
+
+
+
+<h1> About Kyoto </h1> 
+
+
+
+<p>
+
+
+
+Kyoto (京都, Kyōto) is Japan’s oldest city and served as the nation’s capital and the emperor’s residence for over 1,000 years, from 794 until 1868. Over the centuries, the city has been destroyed by many wars and fires, however, because of its cultural and historical value Kyoto was largely spared by the WWII bombings. It is for this reason that you can still visit many old cultural landmarks and historical sites. And because of the preserved townscape, you will find many people walking around in a beautiful kimono (traditional Japanese clothing) in Kyoto! If you want to try on a kimono and explore the city, you can easily find some kimono rental shops in Kyoto to complete the look to match the historical sites
+
+</p>
+
+
+
+
+
+</body>
+
+</html>
